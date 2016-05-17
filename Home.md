@@ -1,7 +1,7 @@
 # Algorythms in Java
 Welcome to the algorythms wiki! This project is created to implement various computational algorythms in Java.
 ## Int array sorts
-Main interface: com.oriaxx77.algorythm.sort.intsort.Sort
+Main interface: 
 Implementations:
 * Insertion sort
 * Quick sort
